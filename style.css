@@ -1,0 +1,78 @@
+  .Swippy{
+            background-image: url("image.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 800px;
+            
+        }
+        .fa-brands.fa-sellcast {
+
+            color: purple;
+            margin-left: 30px;
+        }
+        .table h4{
+            display:inline-flex;
+            margin-left: 50px;
+            font-size: bold;
+        }
+        .top-bar{
+            display: flex;
+            
+            
+        }
+        .table{
+            margin-left: 400px;
+        }
+        .boo{
+            background-color: transparent;
+        }
+        .table1{
+            margin-left: 200px;
+            display: inline-flex;
+        }
+        .fa-brands.fa-spotify{
+            color: purple;
+            font-size: 40px;
+            margin-top: 15px;
+            margin-left: 30px;
+
+        }
+        .five{
+            color: purple;
+        }
+        .center{
+            margin-top: 200px;
+        }
+        h1{
+            font-size: 60px;
+            margin-left: 70px;
+            
+        }
+        p{
+            margin-left: 70px;
+        }
+        .Get-Started{
+            background-color: purple;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 15px;
+            font-size: 20px;
+            margin-left: 70px;
+            
+        }
+        .play-video{
+            background-color: transparent;
+            color: purple;
+            border: 2px solid purple;
+            padding: 15px 25px;
+            border-radius: 15px;
+            font-size: 20px;
+            margin-left: 30px;
+        }
+        .lower{
+            display: flex;
+        }
+        h5{
+            margin-left: 20px;
+        }
